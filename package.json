@@ -1,0 +1,14 @@
+{
+  "name": "spa-workshop-2",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "serve -l 4173 .",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0",
+    "serve": "^14.2.1"
+  }
+}
+

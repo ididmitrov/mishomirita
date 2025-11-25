@@ -1,0 +1,133 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - heading "PokéDex" [level=1] [ref=e5]
+      - paragraph [ref=e6]: PokéAPI данни + локален CRUD слой
+      - button "Добави покемон" [ref=e8] [cursor=pointer]
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - paragraph [ref=e11]: Здравей,
+        - strong [ref=e12]: Ash 1763995129567
+      - button "Изход" [ref=e13] [cursor=pointer]
+  - generic [ref=e14]:
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]: Търсене по име
+        - searchbox "Търсене по име" [ref=e18]
+      - generic [ref=e19]:
+        - generic [ref=e20]: Филтър по тип
+        - combobox "Филтър по тип" [ref=e21]:
+          - option "Всички" [selected]
+          - option "Custom записи"
+          - option "bug"
+          - option "dark"
+          - option "dragon"
+          - option "electric"
+          - option "fairy"
+          - option "fighting"
+          - option "fire"
+          - option "flying"
+          - option "ghost"
+          - option "grass"
+          - option "ground"
+          - option "ice"
+          - option "normal"
+          - option "poison"
+          - option "psychic"
+          - option "rock"
+          - option "steel"
+          - option "water"
+    - generic [ref=e22]:
+      - paragraph [ref=e23]: All Pokémon
+      - generic [ref=e24]: Общо 1329
+    - generic [ref=e25]:
+      - article [ref=e26]:
+        - img "Bulbasaur" [ref=e27]
+        - heading "Bulbasaur" [level=3] [ref=e28]
+        - generic [ref=e29]: grass
+        - button "Детайли" [ref=e31] [cursor=pointer]
+      - article [ref=e32]:
+        - img "Ivysaur" [ref=e33]
+        - heading "Ivysaur" [level=3] [ref=e34]
+        - generic [ref=e35]: grass
+        - button "Детайли" [ref=e37] [cursor=pointer]
+      - article [ref=e38]:
+        - img "Venusaur" [ref=e39]
+        - heading "Venusaur" [level=3] [ref=e40]
+        - generic [ref=e41]: grass
+        - button "Детайли" [ref=e43] [cursor=pointer]
+      - article [ref=e44]:
+        - img "Charmander" [ref=e45]
+        - heading "Charmander" [level=3] [ref=e46]
+        - generic [ref=e47]: fire
+        - button "Детайли" [ref=e49] [cursor=pointer]
+      - article [ref=e50]:
+        - img "Charmeleon" [ref=e51]
+        - heading "Charmeleon" [level=3] [ref=e52]
+        - generic [ref=e53]: fire
+        - button "Детайли" [ref=e55] [cursor=pointer]
+      - article [ref=e56]:
+        - img "Charizard" [ref=e57]
+        - heading "Charizard" [level=3] [ref=e58]
+        - generic [ref=e59]: fire
+        - button "Детайли" [ref=e61] [cursor=pointer]
+      - article [ref=e62]:
+        - img "Squirtle" [ref=e63]
+        - heading "Squirtle" [level=3] [ref=e64]
+        - generic [ref=e65]: water
+        - button "Детайли" [ref=e67] [cursor=pointer]
+      - article [ref=e68]:
+        - img "Wartortle" [ref=e69]
+        - heading "Wartortle" [level=3] [ref=e70]
+        - generic [ref=e71]: water
+        - button "Детайли" [ref=e73] [cursor=pointer]
+      - article [ref=e74]:
+        - img "Blastoise" [ref=e75]
+        - heading "Blastoise" [level=3] [ref=e76]
+        - generic [ref=e77]: water
+        - button "Детайли" [ref=e79] [cursor=pointer]
+      - article [ref=e80]:
+        - img "Caterpie" [ref=e81]
+        - heading "Caterpie" [level=3] [ref=e82]
+        - generic [ref=e83]: bug
+        - button "Детайли" [ref=e85] [cursor=pointer]
+      - article [ref=e86]:
+        - img "Metapod" [ref=e87]
+        - heading "Metapod" [level=3] [ref=e88]
+        - generic [ref=e89]: bug
+        - button "Детайли" [ref=e91] [cursor=pointer]
+      - article [ref=e92]:
+        - img "Butterfree" [ref=e93]
+        - heading "Butterfree" [level=3] [ref=e94]
+        - generic [ref=e95]: bug
+        - button "Детайли" [ref=e97] [cursor=pointer]
+      - article [ref=e98]:
+        - img "Weedle" [ref=e99]
+        - heading "Weedle" [level=3] [ref=e100]
+        - generic [ref=e101]: bug
+        - button "Детайли" [ref=e103] [cursor=pointer]
+      - article [ref=e104]:
+        - img "Kakuna" [ref=e105]
+        - heading "Kakuna" [level=3] [ref=e106]
+        - generic [ref=e107]: bug
+        - button "Детайли" [ref=e109] [cursor=pointer]
+      - article [ref=e110]:
+        - img "Beedrill" [ref=e111]
+        - heading "Beedrill" [level=3] [ref=e112]
+        - generic [ref=e113]: bug
+        - button "Детайли" [ref=e115] [cursor=pointer]
+    - generic [ref=e116]:
+      - button "⟵ Предишна" [disabled] [ref=e117]
+      - generic [ref=e118]: Страница 1 / 89
+      - button "Следваща ⟶" [ref=e119] [cursor=pointer]
+  - generic [ref=e120]:
+    - paragraph [ref=e121]: Custom entries
+    - article [ref=e123]:
+      - img "Voltkit" [ref=e124]
+      - heading "Voltkit" [level=3] [ref=e125]
+      - generic [ref=e126]: custom
+      - button "Детайли" [ref=e128] [cursor=pointer]
+```
